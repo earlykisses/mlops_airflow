@@ -1,0 +1,31 @@
+# Data: only the public IBM Telco sample dataset is committed,
+# so the project runs right after cloning. Anything else stays local.
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/raw/Telco-Customer-Churn.csv
+
+# Virtual environments.
+.venv/
+venv/
+
+# Generated training outputs.
+models/*
+!models/.gitkeep
+reports/
+
+# Local MLflow tracking store and artifacts.
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Python / tooling caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets.
+.env
+.env.*
+!.env.example
